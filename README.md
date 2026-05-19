@@ -28,6 +28,21 @@
 
 设备通过 STM32 产生 PWM 信号，实现激光雷达与相机的硬件时间同步。Jetson Nano 通过网口接收雷达数据，通过 USB 接收相机图像，运行 FAST-LIVO2 算法进行实时建图。整套系统由 LIPO 电池供电，显示屏用于实时查看重建效果。
 
+## FAST-LIVO2 算法简介
+
+FAST-LIVO2 是由香港大学 MARS 实验室开发的开源激光雷达-惯性-视觉里程计算法。该算法融合了 LiDAR、IMU 和相机三种传感器数据，能够实现高精度、鲁棒的实时三维重建。其核心特点包括：
+
+- **多传感器融合**：紧密耦合 LiDAR 点云、IMU 惯性数据和相机图像，提升定位与建图精度
+- **实时性**：针对嵌入式平台（如 Jetson Nano）进行了优化，支持实时运行
+- **鲁棒性**：在光照变化、纹理缺失等复杂场景下仍能保持稳定性能
+- **轻量化**：算法设计轻量，适合在资源受限的边缘设备上部署
+
+源仓库：
+
+FAST-LIVO2：[https://github.com/hku-mars/FAST-LIVO2](https://github.com/hku-mars/FAST-LIVO2.git)
+
+LIV_handheld：[https://github.com/xuankuzcr/LIV_handhold](https://github.com/xuankuzcr/LIV_handhold.git)
+
 ## 知识文档目录
 
 本仓库包含以下技术文档，记录了从硬件选型到算法运行的完整过程：
@@ -46,3 +61,8 @@
 3. 按照 [海康工业相机内参标定](知识文档/海康工业相机内参标定.md) 完成相机内参标定
 4. 按照 [外参标定——FAST-Calib](知识文档/外参标定——FAST-Calib.md) 完成雷达-相机联合标定
 5. 按照 [FAST-LIVO2 算法运行](知识文档/FAST-LIVO2算法运行.md) 启动建图
+
+## 致谢
+
+- [FAST-LIVO2](https://github.com/hku-mars/FAST-LIVO2) - 开源激光雷达-惯性-视觉里程计算法
+- [FAST-Calib](https://github.com/hku-mars/FAST-Calib) - 开源激光雷达-相机标定工具
