@@ -58,10 +58,10 @@ LIV_handheld：[https://github.com/xuankuzcr/LIV_handhold](https://github.com/xu
 
 ## 3D打印支架 (CAD Models)
 
-本项目包含为各硬件模块定制的手持设备组装支架，所有的结构件图纸均开源，可以直接进行3D打印。相关模型文件位于 [`3D打印支架`](./3D打印支架/) 目录下：
+本项目包含为各硬件模块定制的手持设备组装支架，所有的结构件图纸均开源，可以直接进行3D打印。相关模型文件位于 [`3d-printed-bracket`](./3d-printed-bracket/) 目录下：
 
-- **SolidWorks 源文件**：包含 `底座.SLDPRT`、`相机底座.SLDPRT`、`零件3屏幕.SLDPRT` 等零件文件，以及整体的装配体 `装配体2.SLDASM`。方便有需求的开发者进行二次修改。
-- **STL 打印文件**：位于 [`3D打印支架/STL`](./3D打印支架/STL/) 目录下，可直接导入切片软件（如 Cura, PrusaSlicer 等）进行3D打印。
+- **SolidWorks 源文件**：包含 `base.SLDPRT`、`camera-mount.SLDPRT`、`part3-screen.SLDPRT` 等零件文件，以及整体的装配体 `assembly2.SLDASM`。方便有需求的开发者进行二次修改。
+- **STL 打印文件**：位于 [`3d-printed-bracket/STL`](./3d-printed-bracket/STL/) 目录下，可直接导入切片软件（如 Cura, PrusaSlicer 等）进行3D打印。
 
 **打印建议**：
 * 推荐材料：PLA+ 或 PETG（需保证一定的结构强度以支撑雷达与电池）

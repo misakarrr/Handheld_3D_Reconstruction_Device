@@ -58,10 +58,10 @@ This repository contains the following technical documents, recording the comple
 
 ## 3D Printed Bracket (CAD Models)
 
-This project includes custom handheld device assembly brackets for each hardware module. All structural drawings are open-source and can be directly 3D printed. Related model files are located in the [`3D打印支架`](./3D打印支架/) directory:
+This project includes custom handheld device assembly brackets for each hardware module. All structural drawings are open-source and can be directly 3D printed. Related model files are located in the [`3d-printed-bracket`](./3d-printed-bracket/) directory:
 
-- **SolidWorks Source Files**: Contains part files like `底座.SLDPRT`, `相机底座.SLDPRT`, `零件3屏幕.SLDPRT`, and assembly file `装配体2.SLDASM`. Convenient for developers to make secondary modifications.
-- **STL Print Files**: Located in [`3D打印支架/STL`](./3D打印支架/STL/) directory, can be directly imported into slicing software (like Cura, PrusaSlicer, etc.) for 3D printing.
+- **SolidWorks Source Files**: Contains part files like `base.SLDPRT`, `camera-mount.SLDPRT`, `part3-screen.SLDPRT`, and assembly file `assembly2.SLDASM`. Convenient for developers to make secondary modifications.
+- **STL Print Files**: Located in [`3d-printed-bracket/STL`](./3d-printed-bracket/STL/) directory, can be directly imported into slicing software (like Cura, PrusaSlicer, etc.) for 3D printing.
 
 **Printing Recommendations**:
 * Recommended materials: PLA+ or PETG (ensure sufficient structural strength to support LiDAR and battery)
